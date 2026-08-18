@@ -22,8 +22,8 @@
 <h3 align="center">📊 Estatísticas</h3>
 
 <p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=ezequielmdev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ezequielmdev&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+  <img height="165em" src="https://github-readme-stats-rickstaa.vercel.app/api?username=ezequielmdev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
+  <img height="165em" src="https://github-readme-stats-rickstaa.vercel.app/api/top-langs/?username=ezequielmdev&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 </p>
 
 <p align="center"><em>Ser desenvolvedor é uma viagem onde a próxima parada é a solução de um problema.</em></p>
