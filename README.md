@@ -1,16 +1,29 @@
-# Olá Sou Ezequiel Marques 😉
+<h1 align="center">👋 Olá, sou o Ezequiel Marques</h1>
+<h3 align="center">💻 Programo por Hobbie</h3>
 
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white
-)](https://www.linkedin.com/in/ezequielmdev/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ezequielmdev)
+<p align="center">
+  <a href="https://www.linkedin.com/in/ezequielmdev/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://www.instagram.com/thecapim/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  <a href="https://github.com/ezequielmdev?tab=followers">
+    <img src="https://img.shields.io/github/followers/ezequielmdev?style=for-the-badge&color=1e90ff&logo=github&label=Seguidores&labelColor=0f172a" alt="Seguidores"/>
+  </a>
+</p>
 
-![ezequielmdev GitHub stats](https://github-readme-stats.vercel.app/api?username=ezequielmdev&show_icons=true&theme=dark#gh-dark-mode-only)
+<h3 align="center">🛠️ Linguagens e Tecnologias</h3>
 
-## Tecnologias que uso diariamente
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,html,css,react,tailwind,nodejs,express,mongodb,git,github" alt="Tech stack"/>
+</p>
 
-<div style="display: inline_block"><br/> 
- <img align="center" alt="html5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
- <img align="center" alt="css" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-<div>
+<h3 align="center">📊 Estatísticas</h3>
 
-#### Ser desenvolvedor é uma viagem onde a próxima parada é a solução de um problema.
+<p align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=ezequielmdev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ezequielmdev&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+</p>
+
+<p align="center"><em>Ser desenvolvedor é uma viagem onde a próxima parada é a solução de um problema.</em></p>
