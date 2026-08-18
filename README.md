@@ -1,9 +1,10 @@
 <h1 align="center">👋 Olá, sou o Ezequiel Marques</h1>
-<h3 align="center">💻 Programo por Hobbie &nbsp;|&nbsp; 🚀 CEO da <a href="https://7desejos.com">7Desejos.com</a></h3>
+<h3 align="center">CEO @ <a href="https://7desejos.com">7desejos.com</a> 🥂 | Desenvolvendo experiências e conexões em larga escala.</h3>
+<p align="center">💘 Plataforma de date e namoro &nbsp;•&nbsp; 💻 Programo por Hobbie</p>
 
 <p align="center">
   <a href="https://7desejos.com">
-    <img src="https://img.shields.io/badge/🚀_CEO-7Desejos.com-ff4d6d?style=for-the-badge" alt="7Desejos.com"/>
+    <img src="https://img.shields.io/badge/🥂_CEO-7desejos.com-ff4d6d?style=for-the-badge" alt="7desejos.com"/>
   </a>
 </p>
 
@@ -34,6 +35,6 @@
 
 <h3 align="center">🎓 Atualmente</h3>
 
-<p align="center">Cursando Fisioterapia 🩺 — programando nas horas vagas 💻 — CEO da <a href="https://7desejos.com">7Desejos.com</a> 🚀</p>
+<p align="center">Cursando Fisioterapia 🩺 — programando nas horas vagas 💻 — CEO da <a href="https://7desejos.com">7desejos.com</a> 🥂, plataforma de date e namoro</p>
 
-<p align="center"><em>Entre reabilitar corpos, debugar código e construir a 7Desejos, encontrei várias formas de resolver problemas.</em></p>
+<p align="center"><em>Entre reabilitar corpos, debugar código e construir conexões em escala na 7Desejos, encontrei várias formas de resolver problemas.</em></p>
