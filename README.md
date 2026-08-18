@@ -1,5 +1,11 @@
 <h1 align="center">👋 Olá, sou o Ezequiel Marques</h1>
-<h3 align="center">💻 Programo por Hobbie</h3>
+<h3 align="center">💻 Programo por Hobbie &nbsp;|&nbsp; 🚀 CEO da <a href="https://7desejos.com">7Desejos.com</a></h3>
+
+<p align="center">
+  <a href="https://7desejos.com">
+    <img src="https://img.shields.io/badge/🚀_CEO-7Desejos.com-ff4d6d?style=for-the-badge" alt="7Desejos.com"/>
+  </a>
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ezequielmdev/">
@@ -28,6 +34,6 @@
 
 <h3 align="center">🎓 Atualmente</h3>
 
-<p align="center">Cursando Fisioterapia 🩺 — programando nas horas vagas 💻</p>
+<p align="center">Cursando Fisioterapia 🩺 — programando nas horas vagas 💻 — CEO da <a href="https://7desejos.com">7Desejos.com</a> 🚀</p>
 
-<p align="center"><em>Entre reabilitar corpos e debugar código, encontrei duas formas de resolver problemas.</em></p>
+<p align="center"><em>Entre reabilitar corpos, debugar código e construir a 7Desejos, encontrei várias formas de resolver problemas.</em></p>
