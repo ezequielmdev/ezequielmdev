@@ -26,4 +26,8 @@
   <img height="165em" src="https://github-readme-stats-rickstaa.vercel.app/api/top-langs/?username=ezequielmdev&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 </p>
 
-<p align="center"><em>Ser desenvolvedor é uma viagem onde a próxima parada é a solução de um problema.</em></p>
+<h3 align="center">🎓 Atualmente</h3>
+
+<p align="center">Cursando Fisioterapia 🩺 — programando nas horas vagas 💻</p>
+
+<p align="center"><em>Entre reabilitar corpos e debugar código, encontrei duas formas de resolver problemas.</em></p>
