@@ -8,8 +8,8 @@
   <a href="https://www.instagram.com/thecapim/">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
-  <a href="https://github.com/ezequiel.marquesc?tab=followers">
-    <img src="https://img.shields.io/github/followers/ezequiel.marquesc?style=for-the-badge&color=1e90ff&logo=github&label=Seguidores&labelColor=0f172a" alt="Seguidores"/>
+  <a href="https://github.com/ezequielmdev?tab=followers">
+    <img src="https://img.shields.io/github/followers/ezequielmdev?style=for-the-badge&color=1e90ff&logo=github&label=Seguidores&labelColor=0f172a" alt="Seguidores"/>
   </a>
 </p>
 
