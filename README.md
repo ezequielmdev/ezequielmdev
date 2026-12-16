@@ -19,13 +19,6 @@
   <img src="https://skillicons.dev/icons?i=js,html,css,react,tailwind,nodejs,express,mongodb,git,github" alt="Tech stack"/>
 </p>
 
-<h3 align="center">📊 Estatísticas</h3>
-
-<p align="center">
-  <img height="165em" src="https://github-readme-stats-rickstaa.vercel.app/api?username=ezequiel.marquescv&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="165em" src="https://github-readme-stats-rickstaa.vercel.app/api/top-langs/?username=ezequiel.marquescv&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-</p>
-
 <h3 align="center">🎓 Atualmente</h3>
 
 <p align="center">Cursando Fisioterapia 🩺 — programando nas horas vagas 💻</p>
